@@ -4,4 +4,4 @@
 
 **Customization**
 
-* [Header text and color](Customization)
+* [Header text and color](Header-text-and-color)
