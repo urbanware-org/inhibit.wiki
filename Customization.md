@@ -1,4 +1,4 @@
-## Customization
+# Header
 
 The header can be fully customized and colorized with *Bash* color codes.
 
