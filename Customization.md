@@ -87,6 +87,8 @@ header="\e[31m
 
 ## Color codes
 
+Below is the list of the typical and most common colors.
+
 | Code  | Dark colors         |   | Code  | Light colors |
 | ----- | ------------------- | - | ----- | ------------ |
 | `30m` | Black               |   | `97m` | White        |
