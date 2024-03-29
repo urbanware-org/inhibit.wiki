@@ -51,7 +51,7 @@ This custom header should work on a pure text-based environment, but display the
 
 ## Colorization
 
-As this is nothing different than a string processed by the *Bash* shell, there also can be multiple color codes allowing different colors in the same header. The list of the most common colors can be found here.
+As this is nothing different than a string processed by the *Bash* shell, there also can be multiple color codes allowing different colors in the same header. The list of the most common colors can be found [here](https://github.com/urbanware-org/inhibit/wiki/Customization#color-codes).
 
 For example, to display the whole header in red, start the string with the corresponding color code:
 
