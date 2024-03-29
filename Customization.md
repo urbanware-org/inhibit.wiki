@@ -1,12 +1,39 @@
-# Custom header
+# Customization
 
-The header can be fully customized and colorized with *Bash* color codes.
+The header above the lines to confirm the action can be fully customized and colorized.
 
-## Custom header text
+You can easily do that inside the config file `inhibit.conf` by modifying the `header` variable.
 
-For example, by using different characters for the letters and adding a frame around:
+If you leave it completely empty
+
+```bash
+header=""
+```
+
+the default header will be used.
+
+## Header text
+
+The header text can consist of letters, numbers or special characters, except for double quotes (`"`).
+
+By default, *Inhibit* uses the following header, which consists of "usual" special characters, which can be found on the keyboard:
 
 ```
+####  ##    ##  ##    ##  ####  #######   ####  ########  ########  #######
+ ##   ###   ##  ##    ##   ##   ##    ##   ##      ##     ##        ##    ##
+ ##   ####  ##  ##    ##   ##   ##    ##   ##      ##     ##        ##    ##
+ ##   ## ## ##  ########   ##   #######    ##      ##     ######    ##    ##
+ ##   ##  ####  ##    ##   ##   ##    ##   ##      ##     ##        ##    ##
+ ##   ##   ###  ##    ##   ##   ##    ##   ##      ##     ##        ##    ##
+####  ##    ##  ##    ##  ####  #######   ####     ##     ########  #######
+```
+
+However, you can also use special Unicode characters. However, you should be aware of the fact, that they may not be displayed correctly on a pure text-based environment.
+
+The following example uses Unicode characters for the letters and the frame around:
+
+```bash
+header="
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃    ████ ██    ██ ██    ██ ████ ███████  ████ ████████ ████████ ███████     ┃
 ┃     ██  ███   ██ ██    ██  ██  ██    ██  ██     ██    ██       ██    ██    ┃
@@ -18,11 +45,13 @@ For example, by using different characters for the letters and adding a frame ar
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 
-You can set the custom header inside the config file `inhibit.conf` by simply adding it as string into the `header` variable.
+This custom header should work on a pure text-based environment, but display the line as a double one.
 
-## 
+[Top](#)
 
-including color codes as mentioned above.
+## Colorization
+
+As this is nothing different than a string processed by the *Bash* shell, there also can be multiple color codes allowing different colors in the same header. The list of the most common colors can be found here.
 
 For example, to display the whole header in red, start the string with the corresponding color code:
 
@@ -39,9 +68,7 @@ header="\e[91m
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛"
 ```
 
-As this is nothing different than a string processed by the *Bash* shell, there also can be multiple color codes allowing different colors in the same header.
-
-For example, letters in light red with a dark red frame around:
+If you want to e.g. change the frame color to dark red, modify the variable as follows:
 
 ```bash
 header="\e[31m
@@ -56,7 +83,9 @@ header="\e[31m
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛"
 ```
 
-### Color codes
+[Top](#)
+
+## Color codes
 
 | Code  | Dark colors         |   | Code  | Light colors |
 | ----- | ------------------- | - | ----- | ------------ |
@@ -70,3 +99,5 @@ header="\e[31m
 | `31m` | Dark red            |   | `91m` | Light red    |
 
 You can use `0m` to reset the color to the default one used by the shell.
+
+[Top](#)
