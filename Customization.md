@@ -2,7 +2,7 @@
 
 The header can be fully customized and colorized with *Bash* color codes.
 
-### Header text
+## Custom header text
 
 For example, by using different characters for the letters and adding a frame around:
 
@@ -18,7 +18,11 @@ For example, by using different characters for the letters and adding a frame ar
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
 ```
 
-You can set the custom header inside the config file `inhibit.conf` by simply adding it as string into the `header` variable, including color codes as mentioned above.
+You can set the custom header inside the config file `inhibit.conf` by simply adding it as string into the `header` variable.
+
+## 
+
+including color codes as mentioned above.
 
 For example, to display the whole header in red, start the string with the corresponding color code:
 
