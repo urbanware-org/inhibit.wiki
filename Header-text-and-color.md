@@ -1,4 +1,4 @@
-# Customization
+# Header text and color
 
 **Table of contents**
 *   [General](#general)
