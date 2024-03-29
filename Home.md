@@ -8,6 +8,6 @@
 
 ## Customization
 
-The heading above the lines to confirm the action can be fully customized and colorized. Details can be found [here](https://github.com/urbanware-org/inhibit/wiki/Customization).
+The header above the lines to confirm the action can be fully customized and colorized. Details can be found [here](https://github.com/urbanware-org/inhibit/wiki/Customization).
 
 [Top](#)
