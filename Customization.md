@@ -1,5 +1,15 @@
 # Customization
 
+**Table of contents**
+*   [General](#general)
+*   [Header text](#header-text)
+*   [Colorization](#colorization)
+*   [Color codes](#color-codes)
+
+----
+
+## General
+
 The header above the lines to confirm the action can be fully customized and colorized.
 
 You can easily do that inside the config file `inhibit.conf` by modifying the `header` variable.
