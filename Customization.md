@@ -22,6 +22,8 @@ header=""
 
 the default header will be used.
 
+[Top](#)
+
 ## Header text
 
 The header text can consist of letters, numbers or special characters, except for double quotes (`"`).
