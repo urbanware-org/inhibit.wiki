@@ -53,6 +53,8 @@ This custom header should work on a pure text-based environment, but display the
 
 As this is nothing different than a string processed by the *Bash* shell, there also can be multiple color codes allowing different colors in the same header. The list of the most common colors can be found [here](https://github.com/urbanware-org/inhibit/wiki/Customization#color-codes).
 
+The color codes always start with `\e[`, so the complete color code for red (`91m`) would be `\e[91m`.
+
 For example, to display the whole header in red, start the string with the corresponding color code:
 
 ```bash
@@ -87,7 +89,11 @@ header="\e[31m
 
 ## Color codes
 
-Below is the list of the typical and most common colors.
+Below is the list of the "typical" and most common shell colors.
+
+As mentioned above, the color codes always start with `\e[`, so the complete color code for red (`91m`) would be `\e[91m`.
+
+You can use `0m` to reset the color to the default one used by the shell.
 
 | Code  | Dark colors         |   | Code  | Light colors |
 | ----- | ------------------- | - | ----- | ------------ |
@@ -99,7 +105,5 @@ Below is the list of the typical and most common colors.
 | `32m` | Dark green          |   | `92m` | Light green  |
 | `35m` | Dark purple         |   | `95m` | Light purple |
 | `31m` | Dark red            |   | `91m` | Light red    |
-
-You can use `0m` to reset the color to the default one used by the shell.
 
 [Top](#)
