@@ -14,8 +14,10 @@ The header above the lines to confirm the action can be fully customized and col
 
 ## Interactive dialogs
 
-<img src="https://raw.githubusercontent.com/urbanware-org/inhibit/master/wiki/inhibit_dialog.png" alt="Inhibit confirm dialog" width=320px align="right"/>Since *Inhibit* version 1.4.0, you can use interactive dialogs to confirm the requested action.
+<img src="https://raw.githubusercontent.com/urbanware-org/inhibit/master/wiki/inhibit_dialog.png" alt="Inhibit confirm dialog" width=320px align="right"/>Since *Inhibit* version 1.4.0, you can use interactive dialogs to confirm the requested action. Those dialogs are being displayed using the tool `dialog`, other tools (e.g. `whiptail`) are not supported.
 
-Those dialogs are being displayed using the tool `dialog`, other tools (e.g. `whiptail`) are not supported.
+There is no command-line argument to use dialogs. The feature has to be enabled inside `inhibit.conf`, so it is not possible to switch between those modes without editing the config file.
+
+Furthermore, the main dialog does not support any custom headers.
  
 [Top](#)
